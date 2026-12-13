@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <title data-en="Arsen Urdukhanov — websites, design and AI content">Арсен Урдуханов — сайты, дизайн и AI-контент</title>
+  <meta name="description" content="Веб-дизайнер и разработчик из Санкт-Петербурга. Сайты под ключ, дизайн для бизнеса и AI-контент. Примеры работ, цены и расчёт стоимости сайта." data-en-content="Web designer and developer based in St Petersburg. Websites, business design and AI content. Browse projects, explore pricing and get a website estimate.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="preferences.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="glow.js"></script>
+</head>
+<body id="top">
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="star" viewBox="0 0 64 64"><path d="M32 0v64M0 32h64M9.4 9.4l45.2 45.2m0-45.2L9.4 54.6" stroke="currentColor" stroke-width="9"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 10.3C7.4 8 14.3 5.2 20.1 3c1.6-.6 2.1.1 1.8 1.9l-3.1 14.5c-.2 1.3-1 1.7-2 1L10 15.2c-.7-.5-.6-1 .1-1.6l7.2-6.7c.5-.5.2-.8-.4-.4l-10 6.2c-.6.4-1.1.4-1.9.2l-3-.9c-1.3-.4-1.3-1.1 0-1.7Z"/></symbol>
+  </svg>
+  <a class="skip" href="#services" data-en="Skip to services">Перейти к услугам</a>
+  <header class="wrap mast">
+    <a class="brand" href="#top" data-en="Arsen Urdukhanov"><img width="34" height="34" src="favicon.svg" alt="">Арсен Урдуханов</a>
+    <nav id="nav" aria-label="Разделы сайта" data-en-aria-label="Site navigation">
+      <a href="#services" data-en="Services">Услуги</a>
+      <a href="#work" data-en="Work">Работы</a>
+      <a href="#calculator" data-en="Calculator">Калькулятор</a>
+      <a href="#about" data-en="About">Обо мне</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-contact" href="#contact" data-en="Let’s talk">Обсудить проект</a>
+    </nav>
+    <div class="preferences">
+      <button id="lang" type="button" aria-label="Switch to English"><span>RU</span> / <span>EN</span></button>
+      <label class="region">
+        <span aria-hidden="true" id="currency">RUB</span>
+        <svg aria-hidden="true" viewBox="0 0 12 8"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <select id="market" aria-label="Регион и валюта" data-en-aria-label="Pricing region and currency">
+          <option value="ru" data-en="Russia · RUB">Россия · ₽</option>
+          <option value="world" data-en="International · USD">Другие страны · $</option>
+        </select>
+      </label>
+      <button id="theme" type="button" aria-label="Тёмная тема">
+        <svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.7 14.5A9 9 0 0 1 9.5 3.3a9 9 0 1 0 11.2 11.2Z"/></svg>
+        <svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </div>
+    <a class="button" href="#contact" data-en="Let’s talk">Обсудить<span class="wide" data-en=""> проект</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню" data-en-aria-label="Menu"><span></span><span></span></button>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <a class="portrait" href="#about" aria-label="Подробнее обо мне" data-en-aria-label="About me">
+        <svg class="orbit" viewBox="0 0 340 142" aria-hidden="true"></svg>
+        <img src="assets/arsen.jpg" width="640" height="640" alt="Арсен Урдуханов" data-en-alt="Arsen Urdukhanov">
+        <svg class="spark" aria-hidden="true"><use href="#star"/></svg>
+      </a>
+      <h1 data-en="Websites," data-en-after="&amp; AI content">Сайты, <em data-en="design">дизайн</em> <br>и AI-контент<span>.</span></h1>
+      <p data-en="Hi, I’m Arsen, a web designer and developer based in St Petersburg." data-en-after="I work directly with businesses from the first idea to launch.">Привет, я Арсен — веб-дизайнер и разработчик из Санкт-Петербурга.<br>
+        Работаю с бизнесом напрямую, от первой идеи до запуска.</p>
+    </section>
+    <section id="services" aria-label="Услуги и стоимость" data-en-aria-label="Services and pricing">
+      <div class="directions"></div>
+      <div class="catalog" id="catalog" hidden></div>
+      <noscript data-en="Enable JavaScript to see the services and calculator or">Включите JavaScript, чтобы открыть каталог и калькулятор, или <a href="https://t.me/Spacion" data-en="message me on Telegram">напишите мне в Telegram</a>.</noscript>
+    </section>
+    <section id="work" class="block">
+      <div class="section-top">
+        <h2 data-en="Selected work">Избранные работы<sup>04</sup></h2>
+        <a class="under" href="https://spacionzz.github.io/" target="_blank" rel="noopener" data-en="Full portfolio">Всё портфолио <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="projects">
+        <button type="button" class="film-card" data-play-zelo aria-haspopup="dialog" aria-label="Смотреть рекламный ролик ZÉLO, 10 секунд" data-en-aria-label="Play the ZÉLO commercial, 10 seconds">
+          <span class="cover">
+            <img src="assets/zelo-cover.webp" loading="lazy" alt="">
+            <span class="duration">0:10</span>
+          </span>
+          <span class="film-title">ZÉLO <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></svg></span>
+          <span class="film-meta" data-en="3D commercial · Concept">Рекламный 3D-ролик · Концепт</span>
+        </button>
+        <a href="https://spacionzz.github.io/#project/mancars" target="_blank" rel="noopener">
+          <div class="cover"><img src="assets/mancars-cover.webp" alt="Макет сайта аренды автомобиля" data-en-alt="Car rental website design" loading="lazy"></div>
+          <h3>ManCars <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p data-en="Premium car rental website">Сайт аренды премиальных автомобилей</p>
+        </a>
+        <a href="https://spacionzz.github.io/#project/golden" target="_blank" rel="noopener">
+          <div class="cover"><img src="assets/golden-cover.webp" alt="Экраны мобильного магазина" data-en-alt="Mobile store screens" loading="lazy"></div>
+          <h3>Golden Shop <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p data-en="Mobile fashion store">Мобильный магазин одежды и обуви</p>
+        </a>
+        <a href="https://spacionzz.github.io/#project/pulse" target="_blank" rel="noopener">
+          <div class="cover"><img src="assets/pulse-cover.webp" alt="Интерфейс музыкального плеера" data-en-alt="Music player interface" loading="lazy"></div>
+          <h3>Pulse <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <p data-en="Music player with track search">Музыкальный плеер с поиском треков</p>
+        </a>
+      </div>
+    </section>
+    <section id="calculator" class="block">
+      <div class="section-top"><h2 data-en="How much is a">Сколько стоит <em data-en="website">сайт</em><span>?</span></h2><button class="under" type="reset" form="estimate" data-en="Reset">Сбросить <b aria-hidden="true">↻</b></button></div>
+      <form id="estimate" class="estimator">
+        <div class="settings">
+          <fieldset><legend data-en="Website type">Тип сайта</legend><div class="options types"></div></fieldset>
+          <div class="setting">
+            <label for="pages" data-en="Pages">Количество страниц <small id="included"></small></label>
+            <div class="stepper">
+              <button type="button" aria-label="Убрать страницу" data-en-aria-label="Remove a page" id="minus">−</button>
+              <input id="pages" name="pages" type="number" min="1" max="50" value="1" required inputmode="numeric">
+              <button type="button" aria-label="Добавить страницу" data-en-aria-label="Add a page" id="more">+</button>
+            </div>
+          </div>
+          <fieldset class="setting">
+            <legend data-en="Design">Дизайн</legend>
+            <div class="options">
+              <label data-en="From scratch"><input type="radio" name="design" value="new" checked>С нуля</label>
+              <label data-en="I have a design"><input type="radio" name="design" value="ready">Есть макет</label>
+            </div>
+          </fieldset>
+          <fieldset class="setting">
+            <legend data-en="Copy">Тексты</legend>
+            <div class="options">
+              <label data-en="I have copy"><input type="radio" name="copy" value="ready" checked>Есть свои</label>
+              <label data-en="Write it for me"><input type="radio" name="copy" value="write">Нужно написать</label>
+            </div>
+          </fieldset>
+          <fieldset class="extras">
+            <legend data-en="Additional features">Дополнительные функции</legend>
+            <label data-en="Second language"><input type="checkbox" name="extra" value="3000" data-usd="40">Вторая языковая версия <small>+3 000 ₽</small></label>
+            <label data-en="Price calculator"><input type="checkbox" name="extra" value="5000" data-usd="70">Калькулятор стоимости <small>+5 000 ₽</small></label>
+            <label data-en="Analytics setup"><input type="checkbox" name="extra" value="2000" data-usd="30">Подключение аналитики <small>+2 000 ₽</small></label>
+          </fieldset>
+          <fieldset class="setting">
+            <legend data-en="Timeline">Сроки</legend>
+            <div class="options">
+              <label data-en="Standard"><input type="radio" name="speed" value="normal" checked>Обычные</label>
+              <label data-en="Rush +30%"><input type="radio" name="speed" value="fast">Срочно +30%</label>
+            </div>
+          </fieldset>
+        </div>
+        <aside class="summary">
+          <p class="label" data-en="Estimated cost">Предварительная стоимость</p>
+          <output id="total" aria-live="polite"></output>
+          <div id="breakdown"></div>
+          <p class="fine" data-en="We’ll agree on the final price and timeline after discussing your project. Domain and hosting fees are separate.">Финальную цену и срок согласуем после обсуждения задачи. Домен и хостинг оплачиваются отдельно.</p>
+          <button type="submit" class="button light" data-en="Discuss estimate">Обсудить расчёт <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </aside>
+      </form>
+    </section>
+    <section class="block split" id="steps">
+      <h2 data-en="How I work">Как я работаю<span>.</span></h2>
+      <ol class="steps">
+        <li><h3 data-en="Getting started">Знакомимся</h3><p data-en="We’ll discuss your goals, audience and references, then agree on the scope, price and timeline.">Обсуждаем задачу, вашу аудиторию и примеры, которые вам нравятся. Фиксируем объём, цену и сроки.</p></li>
+        <li><h3 data-en="Choosing a direction">Выбираем направление</h3><p data-en="I’ll show you a first draft of a key screen or visual so you can give feedback early.">Показываю первый вариант на примере ключевого экрана или изображения. Вы даёте обратную связь.</p></li>
+        <li><h3 data-en="Building the project">Собираю проект</h3><p data-en="I’ll refine the details, share the result and make the revisions we agreed on.">Прорабатываю детали, показываю результат и вношу согласованные правки.</p></li>
+        <li><h3 data-en="Handover">Передаю результат</h3><p data-en="For websites, I test the mobile layout and forms and help you launch. For design and content, I deliver files tailored to each platform.">Для сайта проверяю мобильную версию, формы и помогаю с запуском. Для дизайна и контента готовлю файлы под ваши площадки.</p></li>
+      </ol>
+    </section>
+    <section class="block split about" id="about">
+      <div><p class="label" data-en="About me">Обо мне</p><img src="assets/arsen.jpg" width="640" height="640" alt="Арсен на мосту" data-en-alt="Arsen on a bridge" loading="lazy"></div>
+      <div>
+        <h2 data-en="Arsen">Арсен <em data-en="Urdukhanov">Урдуханов</em><span>.</span></h2>
+        <p data-en="I’m a web designer and developer based in St Petersburg. At ZetAuto, I created graphics for the website and social media and refined the interface based on client feedback.">Я веб-дизайнер и разработчик из Санкт-Петербурга. В ZetAuto делал графику для сайта и соцсетей, дорабатывал интерфейс по отзывам заказчика.</p>
+        <p data-en="Today I design websites and apps in Figma, build web pages and create visual content. You’ll work directly with me at every stage.">Сейчас проектирую сайты и приложения в Figma, верстаю страницы и создаю визуальные материалы. Вы общаетесь со мной напрямую на каждом этапе.</p>
+        <a class="under" href="https://spacionzz.github.io/" target="_blank" rel="noopener" data-en="View portfolio">Посмотреть портфолио <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <!-- Добавить отзывы после получения согласованных цитат от клиентов. -->
+    <section class="block split" id="faq">
+      <h2 data-en="FAQ">Частые вопросы<span>.</span></h2>
+      <div class="faqs">
+        <details><summary data-en="What do you need to get started?">Что нужно для начала работы?</summary><p data-en="Tell me about your business and your goals. Share any logos, photos, copy or references you have. If you’re starting from scratch, we’ll decide what to prepare together.">Расскажите, чем занимаетесь и что хотите получить. Если есть логотип, фотографии, тексты или примеры, пришлите их. Если материалов пока нет, вместе определим, с чего начать.</p></details>
+        <details><summary data-en="How long will it take?">Сколько времени займёт проект?</summary><p data-en="It depends on the number of pages, how much content is ready and the features you need. I’ll confirm the delivery date before we start. If you have a deadline, please mention it in your enquiry.">Срок зависит от количества страниц, готовности материалов и сложности функций. Назову дату до начала работы. Если у вас уже есть дедлайн, укажите его в заявке.</p></details>
+        <details><summary data-en="How does payment work?">Как проходит оплата?</summary><p data-en="We’ll agree on the price and payment terms before starting. Larger projects can be divided into milestones with a separate price for each.">Перед стартом согласуем сумму и порядок оплаты. Большой проект можно разделить на этапы и договориться о стоимости каждого из них отдельно.</p></details>
+        <details><summary data-en="Are revisions included?">Можно ли внести правки?</summary><p data-en="Yes. We’ll agree on the number of revision rounds in advance. If you need extra work, we’ll discuss the price and timing before going ahead.">Да. До начала работы договоримся, сколько раундов правок входит в цену. Если в процессе появятся новые задачи, сначала обсудим их стоимость и сроки.</p></details>
+        <details><summary data-en="Who pays for the domain and hosting?">Кто оплачивает домен и хостинг?</summary><p data-en="I’ll help you choose a provider and connect your domain. You keep control of the accounts and pay the provider directly for the plan and renewals.">Помогу подобрать площадку и подключить домен. Аккаунты останутся у вас, тариф и продление вы оплачиваете напрямую провайдеру.</p></details>
+        <details><summary data-en="Can I order design or development separately?">Можно заказать только дизайн или вёрстку?</summary><p data-en="Yes. I can deliver a Figma design for your team or build a website from your existing layouts. For the latter, select “I have a design” in the calculator.">Да, могу отдать макет в Figma для вашей команды или сверстать сайт по готовому дизайну. Во втором случае выберите «Есть макет» в калькуляторе.</p></details>
+      </div>
+    </section>
+    <section class="block split" id="contact">
+      <div>
+        <h2 data-en="Have a">Обсудим <em data-en="project in mind">проект</em><span>?</span></h2>
+        <a class="direct" href="https://t.me/Spacion" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#plane"/></svg>@Spacion</a>
+        <a class="direct mail" href="mailto:arsenfinland@gmail.com">arsenfinland@gmail.com</a>
+      </div>
+      <form id="request">
+        <label for="service" data-en="What do you need?">Что вас интересует?</label>
+        <select id="service" name="service"><option value="" data-en="I’d like to discuss a project">Хочу обсудить задачу</option></select>
+        <div id="quote" hidden></div>
+        <label for="name" data-en="What should I call you?">Как к вам обращаться?</label>
+        <input id="name" name="name" placeholder="Ваше имя" data-en-placeholder="Your name" autocomplete="given-name" maxlength="60">
+        <label for="message" data-en="Project details">О проекте</label>
+        <textarea id="message" rows="3" name="message" placeholder="Расскажите о задаче, сроках и пожеланиях" data-en-placeholder="Tell me about the project, deadline and any special requests" maxlength="500"></textarea>
+        <div class="actions">
+          <button type="submit" class="button" data-en="Discuss on Telegram"><svg class="icon" aria-hidden="true"><use href="#plane"/></svg>Обсудить в Telegram</button>
+          <button type="button" id="copy" class="under" data-en="Copy enquiry">Скопировать заявку</button>
+        </div>
+        <p class="fine" id="status" role="status" data-en="Telegram will open a draft. Review it and press Send in the chat.">В Telegram откроется черновик. Проверьте его и нажмите «Отправить» в чате.</p>
+        <textarea id="fallback" hidden readonly aria-label="Текст заявки для копирования" data-en-aria-label="Enquiry text to copy" rows="7"></textarea>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap"><span data-en="© Arsen Urdukhanov, 2026">© Арсен Урдуханов, 2026</span><a href="#top" data-en="Back to top ↑">Наверх ↑</a></footer>
+  <dialog id="film" aria-label="ZÉLO — демонстрационный ролик для вымышленного бренда" data-en-aria-label="ZÉLO — a concept ad for a fictional brand">
+    <button class="close" type="button" aria-label="Закрыть видео" data-en-aria-label="Close video" autofocus>
+      <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>
+    </button>
+    <video controls playsinline preload="none" width="1080" height="1920" poster="assets/zelo-poster.webp"
+      aria-label="Апельсиновая газировка ZÉLO. Открой лето!" data-en-aria-label="ZÉLO orange soda. Open up summer!">
+      <source src="assets/zelo.mp4" type="video/mp4">
+      <a href="assets/zelo.mp4" data-en="Open the video">Открыть видео</a>
+    </video>
+  </dialog>
+</body>
+</html>
