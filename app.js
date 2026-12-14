@@ -161,14 +161,23 @@ function placePanel() {
 }
 narrow.addEventListener('change', placePanel);
 
+const films = {
+  zelo: { title: 'ZÉLO', label: ['Апельсиновая газировка ZÉLO. Открой лето!', 'ZÉLO orange soda. Open up summer!'] },
+  vyra: { title: 'VYRA H1', label: ['Наушники VYRA H1. В своём ритме.', 'VYRA H1 headphones. Find your rhythm.'] }
+};
+
+function filmDemos() {
+  return '<div class="film-demos">' + Object.entries(films).map(([id, film]) => `
+    <button class="film-demo" type="button" data-film="${id}" aria-haspopup="dialog">
+      <img src="assets/${id}-cover.webp" alt="">
+      <span>${film.title} <small>${tr('Смотреть 3D-ролик · 10 сек', 'Play concept ad · 10 sec')}</small></span>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></svg>
+    </button>`).join('') + '</div>';
+}
+
 function drawPanel(i) {
   const group = catalog[i];
-  const demo = group.items.some(item => item.id === 'video') ? `
-    <button class="film-demo" type="button" data-play-zelo aria-haspopup="dialog">
-      <img src="assets/zelo-cover.webp" alt="">
-      <span>ZÉLO <small>${tr('Смотреть 3D-ролик · 10 сек', 'Play concept ad · 10 sec')}</small></span>
-      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></svg>
-    </button>` : '';
+  const demo = group.items.some(item => item.id === 'video') ? filmDemos() : '';
   panel.innerHTML = `<div class="section-top"><h2>${local(group).name}</h2>
     <button class="close" aria-label="${tr('Свернуть услуги','Close services')}">${icon('plus')}</button></div>
     ${demo}
@@ -328,7 +337,13 @@ $('#copy').onclick = async () => {
 const film = $('#film');
 const player = film.querySelector('video');
 document.addEventListener('click', event => {
-  if (!event.target.closest('[data-play-zelo]')) return;
+  const id = event.target.closest('[data-film]')?.dataset.film;
+  if (!id || !films[id]) return;
+  const url = `assets/${id}.mp4`;
+  player.setAttribute('aria-label', tr(...films[id].label));
+  player.poster = `assets/${id}-poster.webp`;
+  player.querySelector('a').href = url;
+  if (player.getAttribute('src') !== url) player.src = url;
   film.showModal();
   player.currentTime = 0;
   player.play().catch(() => { /* Native controls remain available if playback is blocked. */ });
