@@ -8,9 +8,11 @@
   <meta name="description" content="Веб-дизайнер и разработчик из Санкт-Петербурга. Сайты под ключ, дизайн для бизнеса и AI-контент. Примеры работ, цены и расчёт стоимости сайта." data-en-content="Web designer and developer based in St Petersburg. Websites, business design and AI content. Browse projects, explore pricing and get a website estimate.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="zetauto/gallery.css">
   <script src="preferences.js"></script>
   <script defer src="catalog.js"></script>
   <script defer src="app.js"></script>
+  <script defer src="zetauto/gallery.js"></script>
   <script defer src="glow.js"></script>
 </head>
 <body id="top">
@@ -160,11 +162,43 @@
       <div><p class="label" data-en="About me">Обо мне</p><img src="assets/arsen.jpg" width="640" height="640" alt="Арсен на мосту" data-en-alt="Arsen on a bridge" loading="lazy"></div>
       <div>
         <h2 data-en="Arsen">Арсен <em data-en="Urdukhanov">Урдуханов</em><span>.</span></h2>
-        <p data-en="I’m a web designer and developer based in St Petersburg. At ZetAuto, I created graphics for the website and social media and refined the interface based on client feedback.">Я веб-дизайнер и разработчик из Санкт-Петербурга. В ZetAuto делал графику для сайта и соцсетей, дорабатывал интерфейс по отзывам заказчика.</p>
+        <p data-en="I’m a web designer and developer based in St Petersburg. For ZetAuto, a local network of auto repair shops, I redesigned the vehicle make selector, created a new layout for a branch page and designed social media templates.">Я веб-дизайнер и разработчик из Санкт-Петербурга. Для сети автотехцентров ZetAuto я обновил меню выбора марки автомобиля, подготовил редизайн страницы филиала и создал шаблоны постов для соцсетей.</p>
         <p data-en="Today I design websites and apps in Figma, build web pages and create visual content. You’ll work directly with me at every stage.">Сейчас проектирую сайты и приложения в Figma, верстаю страницы и создаю визуальные материалы. Вы общаетесь со мной напрямую на каждом этапе.</p>
-        <a class="under" href="https://spacionzz.github.io/" target="_blank" rel="noopener" data-en="View portfolio">Посмотреть портфолио <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="bio-links">
+          <button type="button" id="show-zetauto" aria-haspopup="dialog" aria-controls="zetauto" hidden>
+            <span class="za-preview" aria-hidden="true"></span>
+            <span class="under" data-en="Work for ZetAuto">Работы для ZetAuto <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span>
+          </button>
+          <a class="under" href="https://spacionzz.github.io/" target="_blank" rel="noopener" data-en="View portfolio">Посмотреть портфолио <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
       </div>
     </section>
+    <dialog id="zetauto" aria-labelledby="za-title">
+      <div class="za-head">
+        <h3 id="za-title">ZetAuto</h3>
+        <div class="za-groups" role="group" aria-label="Разделы проекта" data-en-aria-label="Project sections">
+          <button type="button" data-en="Website">Сайт</button>
+          <button type="button" data-en="Car makes">Марки авто</button>
+          <button type="button" data-en="Social media">Соцсети</button>
+        </div>
+        <button type="button" class="close" aria-label="Закрыть" data-en-aria-label="Close" autofocus><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="za-view" tabindex="0" role="region" aria-labelledby="za-caption">
+        <button type="button" class="za-zoom" aria-pressed="false" aria-label="Увеличить изображение" data-en-aria-label="Zoom image"><img alt=""></button>
+      </div>
+      <div class="za-foot">
+        <div>
+          <span id="za-count"></span>
+          <button type="button" class="za-scale">
+            <span data-en="Zoom in">Увеличить</span>
+            <span data-en="Zoom out">Уменьшить</span>
+          </button>
+          <p id="za-caption" aria-live="polite"></p>
+        </div>
+        <button type="button" class="za-prev" aria-label="Предыдущая работа" data-en-aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" class="za-next" aria-label="Следующая работа" data-en-aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </dialog>
     <!-- Добавить отзывы после получения согласованных цитат от клиентов. -->
     <section class="block split" id="faq">
       <h2 data-en="FAQ">Частые вопросы<span>.</span></h2>
