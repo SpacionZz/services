@@ -70,24 +70,16 @@
     </section>
     <section id="work" class="block">
       <div class="section-top">
-        <h2 data-en="Selected work">Избранные работы<sup>05</sup></h2>
+        <h2 data-en="Selected work">Избранные работы<sup>04</sup></h2>
         <a class="under" href="https://spacionzz.github.io/" target="_blank" rel="noopener" data-en="Full portfolio">Всё портфолио <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="projects">
-        <button type="button" class="film-card" data-film="zelo" aria-haspopup="dialog" aria-label="Смотреть рекламный ролик ZÉLO, 10 секунд" data-en-aria-label="Play the ZÉLO commercial, 10 seconds">
+        <button type="button" class="film-card" data-play-zelo aria-haspopup="dialog" aria-label="Смотреть рекламный ролик ZÉLO, 10 секунд" data-en-aria-label="Play the ZÉLO commercial, 10 seconds">
           <span class="cover">
             <img src="assets/zelo-cover.webp" loading="lazy" alt="">
             <span class="duration">0:10</span>
           </span>
           <span class="film-title">ZÉLO <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></svg></span>
-          <span class="film-meta" data-en="3D commercial · Concept">Рекламный 3D-ролик · Концепт</span>
-        </button>
-        <button type="button" class="film-card" data-film="vyra" aria-haspopup="dialog" aria-label="Смотреть рекламный ролик VYRA H1, 10 секунд" data-en-aria-label="Play the VYRA H1 commercial, 10 seconds">
-          <span class="cover">
-            <img src="assets/vyra-cover.webp" loading="lazy" alt="">
-            <span class="duration">0:10</span>
-          </span>
-          <span class="film-title">VYRA H1 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></svg></span>
           <span class="film-meta" data-en="3D commercial · Concept">Рекламный 3D-ролик · Концепт</span>
         </button>
         <a href="https://spacionzz.github.io/#project/mancars" target="_blank" rel="noopener">
@@ -243,12 +235,14 @@
     </section>
   </main>
   <footer class="wrap"><span data-en="© Arsen Urdukhanov, 2026">© Арсен Урдуханов, 2026</span><a href="#top" data-en="Back to top ↑">Наверх ↑</a></footer>
-  <dialog id="film" aria-label="Рекламный ролик для вымышленного бренда" data-en-aria-label="Concept ad for a fictional brand">
+  <dialog id="film" aria-label="ZÉLO — демонстрационный ролик для вымышленного бренда" data-en-aria-label="ZÉLO — a concept ad for a fictional brand">
     <button class="close" type="button" aria-label="Закрыть видео" data-en-aria-label="Close video" autofocus>
       <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>
     </button>
-    <video controls playsinline preload="none" width="1080" height="1920">
-      <a data-en="Open the video">Открыть видео</a>
+    <video controls playsinline preload="none" width="1080" height="1920" poster="assets/zelo-poster.webp"
+      aria-label="Апельсиновая газировка ZÉLO. Открой лето!" data-en-aria-label="ZÉLO orange soda. Open up summer!">
+      <source src="assets/zelo.mp4" type="video/mp4">
+      <a href="assets/zelo.mp4" data-en="Open the video">Открыть видео</a>
     </video>
   </dialog>
 </body>

@@ -473,11 +473,10 @@ body,.mast,nav,a,.button,.under,#lang,#lang span,#theme,.region,.intro p,h1 span
   .cursor-glow.visible{opacity:1}
 }
 
-/* Два ролика над тремя цифровыми проектами */
-@media(min-width:761px){
-  .projects{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:36px}
-  .projects .film-card{grid-column:span 3}
-  .projects>a{grid-column:span 2}
+/* Ролик ZÉLO */
+@media(min-width:1041px){.projects{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:601px) and (max-width:1040px){
+  .projects{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}
 }
 .film-card,.film-demo{text-align:left;color:var(--ink);transition:color var(--text-fade)}
 .film-card{display:flex;flex-direction:column;align-items:stretch}
@@ -491,10 +490,9 @@ body,.mast,nav,a,.button,.under,#lang,#lang span,#theme,.region,.intro p,h1 span
 .film-title{display:flex;align-items:center;justify-content:space-between;font-size:clamp(23px,2vw,32px);line-height:1.07;letter-spacing:-.05em;font-weight:540;margin:18px 0 5px}
 .film-title .icon{width:.9em;height:.9em}
 .film-meta{color:var(--muted);font-size:15px;letter-spacing:-.02em;line-height:1.55;transition:color var(--text-fade)}
-.film-demos{display:flex;flex-wrap:wrap;gap:16px 40px;margin-bottom:20px}
-.film-demo{display:flex;align-items:center;gap:16px;font-weight:590;font-size:19px;letter-spacing:-.04em}
+.film-demo{display:flex;align-items:center;gap:16px;margin-bottom:20px;font-weight:590;font-size:19px;letter-spacing:-.04em}
 .film-demo img{width:112px;aspect-ratio:1.54;object-fit:cover;border-radius:10px}
-.film-demo .icon{width:1em;flex:none}
+.film-demo .icon{width:1em}
 @media(hover:hover){
   .film-card:hover img{transform:scale(1.05)}
   .film-card:hover,.film-demo:hover{color:var(--hot)}

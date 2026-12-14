@@ -243,10 +243,10 @@ const catalog = [
         id: 'video', title: 'Рекламный AI-ролик', price: 3000, usd: 40,
         en: {
           title: "Short AI video ad",
-          scope: "One scene of up to ten seconds based on your image. I’ll animate the visuals, add a title and deliver an MP4 in one aspect ratio. Voiceovers, extra scenes and custom 3D work like ZÉLO and VYRA H1 are quoted separately.",
+          scope: "One scene of up to ten seconds based on your image. I’ll animate the visuals, add a title and deliver an MP4 in one aspect ratio. Voiceovers, extra scenes and custom 3D work like ZÉLO are quoted separately.",
           example: "A vertical product teaser with animated typography for social media."
         },
-        scope: 'Одна сцена до десяти секунд по вашему изображению. Добавлю движение и титр, подготовлю MP4 в одном формате. Озвучку, дополнительные сцены и 3D-графику, как в роликах ZÉLO и VYRA H1, оценю отдельно.',
+        scope: 'Одна сцена до десяти секунд по вашему изображению. Добавлю движение и титр, подготовлю MP4 в одном формате. Озвучку, дополнительные сцены и 3D-графику, как в ролике ZÉLO, оценю отдельно.',
         example: 'Вертикальный тизер продукта с анимированным текстом для соцсетей.'
       }
     ]
