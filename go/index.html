@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>Арсен Урдуханов — портфолио и услуги</title>
+  <meta name="description" content="Дизайн сайтов и приложений. Посмотрите мои работы, узнайте цены и рассчитайте стоимость проекта.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://arsenux.ru/go/">
+  <meta property="og:title" content="Арсен Урдуханов — портфолио и услуги">
+  <meta property="og:description" content="Дизайн сайтов и приложений, проекты и цены.">
+  <meta property="og:image" content="https://arsenux.ru/assets/arsen.jpg">
+  <meta property="og:url" content="https://arsenux.ru/go/">
+  <style>
+    @font-face {
+      font-family: Inter;
+      src: url(../fonts/inter.ttf) format("truetype");
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: Playfair;
+      src: url(../fonts/playfair.ttf) format("truetype");
+      font-weight: 500;
+      font-style: italic;
+      font-display: swap;
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: 32px 16px;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(ellipse at 92% 6%, #fae1cc, transparent 56%),
+                  radial-gradient(ellipse at 0% 100%, #dce8e3, transparent 60%), #f8f6ef;
+      color: #252522;
+      font: 400 16px/1.4 Inter, Arial, sans-serif;
+      text-align: center;
+    }
+    main { width: min(100%, 456px) }
+    .portrait {
+      position: relative;
+      width: clamp(90px, 16vh, 126px);
+      margin: 0 auto 26px;
+    }
+    .portrait img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 4px solid #fffefa;
+      border-radius: 22%;
+      transform: rotate(-6deg);
+      box-shadow: 0 2px 6px #38291c1f, 0 12px 20px -8px #38291c52;
+    }
+    .portrait svg {
+      position: absolute;
+      right: -17%;
+      bottom: 1%;
+      width: 38%;
+      transform: rotate(12deg);
+      stroke: #e65127;
+      stroke-width: 9;
+    }
+    h1 { margin: 0; font-size: clamp(29px, 9.1vw, 46px); font-weight: 550; line-height: 1.12; letter-spacing: -.06em }
+    em { font: italic 500 1.02em/1.12 Playfair, Georgia, serif }
+    p { margin: 10px 0 0; color: #585851; font-size: clamp(15px, 4vw, 17px); letter-spacing: -.022em }
+    nav { margin-top: clamp(28px, 5vh, 46px); display: grid; gap: 14px }
+    a {
+      display: flex;
+      align-items: center;
+      gap: clamp(12px, 4vw, 20px);
+      padding: 17px clamp(14px, 4vw, 22px);
+      text-align: left;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid #42362320;
+      background: #fffefaeb;
+      box-shadow: 0 4px 12px -6px #3528111c;
+      border-radius: 24px;
+      transition: transform .2s, box-shadow .2s;
+    }
+    a::before {
+      content: "";
+      flex: 0 0 clamp(58px, 18vw, 84px);
+      aspect-ratio: 1;
+      background: url(../assets/directions.webp) center / 300% 100% no-repeat;
+    }
+    a:last-child::before { background-position: left }
+    strong { display: block; font-size: clamp(20px, 5.5vw, 26px); font-weight: 560; letter-spacing: -.045em }
+    small { display: block; margin-top: 2px; font-size: clamp(13px, 3.65vw, 15px); color: #5e5e58; letter-spacing: -.02em }
+    a svg { margin-left: auto; width: 25px; flex: none; stroke: currentColor; stroke-width: 1.8; fill: none }
+    a:focus-visible { outline: 3px solid #b43e1b; outline-offset: 4px }
+    a:is(:hover, :focus-visible) svg { color: #cc411b }
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      a:hover { transform: translateY(-3px); box-shadow: 0 10px 24px -8px #35281125 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="portrait">
+      <img src="../assets/arsen.jpg" width="640" height="640" alt="">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 0v64M0 32h64M9.4 9.4l45.2 45.2m0-45.2L9.4 54.6"/></svg>
+    </div>
+    <h1>Арсен <em>Урдуханов</em></h1>
+    <p>UX/UI-дизайнер и разработчик</p>
+    <nav aria-label="Работы и услуги">
+      <a href="https://spacionzz.github.io/">
+        <span><strong>Портфолио</strong><small>Сайты и приложения</small></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M4 4h16v16"/></svg>
+      </a>
+      <a href="https://arsenux.ru/">
+        <span><strong>Услуги и цены</strong><small>Рассчитать стоимость</small></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M4 4h16v16"/></svg>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
